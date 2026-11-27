@@ -1,0 +1,14 @@
+PG(3,2) (15,7,3), matrix U_+: 338 crystalline states
+   2 states, in pairs b, -b, given by sets of 0 points; (points on a block, number of blocks): [(0, 15)]; example []
+   336 states, in pairs b, -b, given by sets of 5 points; (points on a block, number of blocks): [(1, 5), (3, 10)]; example [0, 3, 4, 5, 6]
+PG(3,2) (15,7,3), matrix U_-: 632 crystalline states
+   2 states, in pairs b, -b, given by sets of 0 points; (points on a block, number of blocks): [(0, 15)]; example []
+   70 states, in pairs b, -b, given by sets of 3 points; (points on a block, number of blocks): [(1, 12), (3, 3)]; example [0, 1, 4]
+   560 states, in pairs b, -b, given by sets of 6 points; (points on a block, number of blocks): [(2, 9), (4, 6)]; example [0, 1, 2, 3, 4, 6]
+plane of order 4 (21,5,1), matrix U_+: 898 crystalline states
+   2 states, in pairs b, -b, given by sets of 0 points; (points on a block, number of blocks): [(0, 21)]; example []
+   336 states, in pairs b, -b, given by sets of 6 points; (points on a block, number of blocks): [(0, 6), (2, 15)]; example [0, 2, 4, 6, 7, 10]
+   560 states, in pairs b, -b, given by sets of 9 points; (points on a block, number of blocks): [(1, 9), (3, 12)]; example [0, 1, 2, 3, 6, 9, 10, 12, 13]
+plane of order 4 (21,5,1), matrix U_-: 722 crystalline states
+   2 states, in pairs b, -b, given by sets of 0 points; (points on a block, number of blocks): [(0, 21)]; example []
+   720 states, in pairs b, -b, given by sets of 7 points; (points on a block, number of blocks): [(1, 14), (3, 7)]; example [0, 1, 4, 5, 7, 8, 9]

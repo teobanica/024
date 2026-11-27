@@ -1,0 +1,12 @@
+N=3: upper bound 5.064495, best value known 5.000000, ratio 0.987265
+N=5: upper bound 11.000000, best value known 11.000000, ratio 1.000000; bound attained, characteristic polynomial of S S^t as expected: True, S is the sign matrix of its polar part: True, |det S| = 48
+N=6: upper bound 14.324555, best value known 14.324555, ratio 1.000000; bound attained, characteristic polynomial of S S^t as expected: True, S is the sign matrix of its polar part: True, |det S| = 160
+N=7: upper bound 18.302490, best value known 17.970563, ratio 0.981864
+N=9: upper bound 26.750523, best value known 26.520397, ratio 0.991397
+N=10: upper bound 31.112698, best value known 31.112698, ratio 1.000000; bound attained, characteristic polynomial of S S^t as expected: True, S is the sign matrix of its polar part: True, |det S| = 73728
+N=11: upper bound 36.205352, best value known 35.700663, ratio 0.986060
+N=13: upper bound 46.569219, best value known 46.569219, ratio 1.000000; bound attained, characteristic polynomial of S S^t as expected: True, S is the sign matrix of its polar part: True, |det S| = 14929920
+N=14: upper bound 51.767258, best value known 51.767258, ratio 1.000000; bound attained, characteristic polynomial of S S^t as expected: True, S is the sign matrix of its polar part: True, |det S| = 77635584
+quadratic majorant of the square root on [0,b]: largest value of sqrt(x) - q(x) over all the cases tested: 1.78e-15
+random sign matrices of orders 5 to 18: 0 violations of the bounds, smallest distance to the bound 0.000
+N=7: |det| of the sign matrix of the Fano plane: 512, of the matrix on the second level: 576

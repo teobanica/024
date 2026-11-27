@@ -1,0 +1,91 @@
+Fano plane (7,3,1): wiring graph with 14 vertices and 21 edges, eigenvalues k, sqrt(n), -sqrt(n), -k with multiplicities 1, v-1, v-1, 1: True; girth 6; splitting of the energy, largest error: 1.8e-15
+Paley biplane (11,5,2): wiring graph with 22 vertices and 55 edges, eigenvalues k, sqrt(n), -sqrt(n), -k with multiplicities 1, v-1, v-1, 1: True; girth 4; splitting of the energy, largest error: 1.8e-15
+plane of order 3 (13,4,1): wiring graph with 26 vertices and 52 edges, eigenvalues k, sqrt(n), -sqrt(n), -k with multiplicities 1, v-1, v-1, 1: True; girth 6; splitting of the energy, largest error: 3.6e-15
+PG(3,2) (15,7,3): wiring graph with 30 vertices and 105 edges, eigenvalues k, sqrt(n), -sqrt(n), -k with multiplicities 1, v-1, v-1, 1: True; girth 4; splitting of the energy, largest error: 2.2e-15
+Paley (19,9,4): wiring graph with 38 vertices and 171 edges, eigenvalues k, sqrt(n), -sqrt(n), -k with multiplicities 1, v-1, v-1, 1: True; girth 4; splitting of the energy, largest error: 2.7e-15
+plane of order 4 (21,5,1): wiring graph with 42 vertices and 105 edges, eigenvalues k, sqrt(n), -sqrt(n), -k with multiplicities 1, v-1, v-1, 1: True; girth 6; splitting of the energy, largest error: 3.6e-15
+Paley (23,11,5): wiring graph with 46 vertices and 253 edges, eigenvalues k, sqrt(n), -sqrt(n), -k with multiplicities 1, v-1, v-1, 1: True; girth 4; splitting of the energy, largest error: 4.0e-15
+plane of order 5 (31,6,1): wiring graph with 62 vertices and 186 edges, eigenvalues k, sqrt(n), -sqrt(n), -k with multiplicities 1, v-1, v-1, 1: True; girth 6; splitting of the energy, largest error: 4.4e-15
+rook graph: strongly regular with parameters (16,6,2,2): True; eigenvalues [-2, 2, 6]; design from the open neighborhoods: True
+Shrikhande graph: strongly regular with parameters (16,6,2,2): True; eigenvalues [-2, 2, 6]; design from the open neighborhoods: True
+Clebsch graph: strongly regular with parameters (16,5,0,2): True; eigenvalues [-3, 1, 5]; design from the closed neighborhoods: True
+board: the matrix 2M - 1 is Hadamard: True, symmetric: True, with diagonal -1 and row sums -4
+board: after normalization the rows of 2M - 1 form a group under the entrywise product, as for the Walsh matrix: True
+board, U_+: 896 crystalline states, numbers of states by number of reversed spins: {0: 1, 4: 60, 6: 192, 8: 390, 10: 192, 12: 60, 16: 1}
+   0 reversed spins, numbers of them on the rows and columns (0, 0, 0, 0) and (0, 0, 0, 0), up to transposition: 1 states
+   4 reversed spins, numbers of them on the rows and columns (0, 0, 2, 2) and (0, 0, 2, 2), up to transposition: 36 states
+   4 reversed spins, numbers of them on the rows and columns (1, 1, 1, 1) and (1, 1, 1, 1), up to transposition: 24 states
+   6 reversed spins, numbers of them on the rows and columns (0, 2, 2, 2) and (1, 1, 1, 3), up to transposition: 192 states
+   8 reversed spins, numbers of them on the rows and columns (0, 0, 4, 4) and (2, 2, 2, 2), up to transposition: 12 states
+   8 reversed spins, numbers of them on the rows and columns (0, 2, 2, 4) and (2, 2, 2, 2), up to transposition: 144 states
+   8 reversed spins, numbers of them on the rows and columns (1, 1, 3, 3) and (1, 1, 3, 3), up to transposition: 144 states
+   8 reversed spins, numbers of them on the rows and columns (2, 2, 2, 2) and (2, 2, 2, 2), up to transposition: 90 states
+   10 reversed spins, numbers of them on the rows and columns (1, 3, 3, 3) and (2, 2, 2, 4), up to transposition: 192 states
+   12 reversed spins, numbers of them on the rows and columns (2, 2, 4, 4) and (2, 2, 4, 4), up to transposition: 36 states
+   12 reversed spins, numbers of them on the rows and columns (3, 3, 3, 3) and (3, 3, 3, 3), up to transposition: 24 states
+   16 reversed spins, numbers of them on the rows and columns (4, 4, 4, 4) and (4, 4, 4, 4), up to transposition: 1 states
+board, U_-: 552 crystalline states, numbers of states by number of reversed spins: {0: 1, 4: 80, 8: 390, 12: 80, 16: 1}
+mask: open cells M' = 1 - M, sign matrix S = 2M - 1: M' S^t = -2n: True, M S^t = 2n - 1 (all-one matrix): True
+   singular values of S: {1.0: 1, 12.0: 142}
+   S/(2 sqrt(n)) = U_+ + (1 - 1/(2 sqrt(n))) P: True
+conference matrix of order 6: 1-norm N sqrt(N-1) = 13.416408; slope of the 1-norm in a random direction against the sum of |(UA)_ii|, largest relative error: 2.2e-05
+   fillings: 64 diagonals, 5 values of Tr|S|, from 13.416408 (2 diagonals) to 14.324555 (10 diagonals); sign matrices of their polar parts: 62
+   balanced diagonals: Tr|S| between 14.142136 and 14.324555, against N sqrt(N) - (N-2)/(4 sqrt(N)) = 14.288690; N sqrt(N) = 14.696938
+conference matrix of order 10: 1-norm N sqrt(N-1) = 30.000000; slope of the 1-norm in a random direction against the sum of |(UA)_ii|, largest relative error: 3.7e-05
+   fillings: 1024 diagonals, 11 values of Tr|S|, from 30.000000 (2 diagonals) to 30.975612 (90 diagonals); sign matrices of their polar parts: 1022
+   balanced diagonals: Tr|S| between 30.878861 and 30.975612, against N sqrt(N) - (N-2)/(4 sqrt(N)) = 30.990321; N sqrt(N) = 31.622777
+conference matrix of order 14: 1-norm N sqrt(N-1) = 50.477718; slope of the 1-norm in a random direction against the sum of |(UA)_ii|, largest relative error: 5.2e-05
+   fillings: 16384 diagonals, 30 values of Tr|S|, from 50.477718 (2 diagonals) to 51.593953 (78 diagonals); sign matrices of their polar parts: 16382
+   balanced diagonals: Tr|S| between 51.456734 and 51.593953, against N sqrt(N) - (N-2)/(4 sqrt(N)) = 51.581420; N sqrt(N) = 52.383203
+Hadamard matrix of order 8, complements D of the invertible submatrices A of size r = 1: law Tr|D| = Tr|A| + (N-2r) sqrt(N), largest error 3.6e-15; polar formula, largest error 6.7e-16
+   Tr|D| = 17.9706, |det A| = 1, |det D| = 512: 64 submatrices, 64 of which are the sign matrices of their polar parts
+Hadamard matrix of order 8, complements D of the invertible submatrices A of size r = 2: law Tr|D| = Tr|A| + (N-2r) sqrt(N), largest error 3.6e-15; polar formula, largest error 5.4e-15
+   Tr|D| = 14.1421, |det A| = 2, |det D| = 128: 448 submatrices, 448 of which are the sign matrices of their polar parts
+Hadamard matrix of order 8, complements D of the invertible submatrices A of size r = 3: law Tr|D| = Tr|A| + (N-2r) sqrt(N), largest error 4.4e-15; polar formula, largest error 3.2e-15
+   Tr|D| = 10.6569, |det A| = 4, |det D| = 32: 1792 submatrices, 1792 of which are the sign matrices of their polar parts
+Hadamard matrix of order 12, complements D of the invertible submatrices A of size r = 1: law Tr|D| = Tr|A| + (N-2r) sqrt(N), largest error 1.4e-14; polar formula, largest error 8.9e-16
+   Tr|D| = 35.6410, |det A| = 1, |det D| = 248832: 144 submatrices, 144 of which are the sign matrices of their polar parts
+Hadamard matrix of order 12, complements D of the invertible submatrices A of size r = 2: law Tr|D| = Tr|A| + (N-2r) sqrt(N), largest error 1.4e-14; polar formula, largest error 4.0e-15
+   Tr|D| = 30.5412, |det A| = 2, |det D| = 41472: 2376 submatrices, 2376 of which are the sign matrices of their polar parts
+Hadamard matrix of order 12, complements D of the invertible submatrices A of size r = 3: law Tr|D| = Tr|A| + (N-2r) sqrt(N), largest error 1.1e-14; polar formula, largest error 6.3e-15
+   Tr|D| = 25.7846, |det A| = 4, |det D| = 6912: 23760 submatrices, 23760 of which are the sign matrices of their polar parts
+Hadamard matrix of order 12, complements D of the invertible submatrices A of size r = 5 (rows 0, 1, 2 inside): law Tr|D| = Tr|A| + (N-2r) sqrt(N), largest error 1.2e-14; polar formula, largest error 7.3e-15
+   Tr|D| = 16.8725, |det A| = 16, |det D| = 192: 432 submatrices, 0 of which are the sign matrices of their polar parts
+   Tr|D| = 16.9695, |det A| = 16, |det D| = 192: 2160 submatrices, 2160 of which are the sign matrices of their polar parts
+   Tr|D| = 17.0471, |det A| = 16, |det D| = 192: 6480 submatrices, 0 of which are the sign matrices of their polar parts
+   Tr|D| = 17.1806, |det A| = 16, |det D| = 192: 5400 submatrices, 4320 of which are the sign matrices of their polar parts
+   Tr|D| = 17.5851, |det A| = 32, |det D| = 384: 4320 submatrices, 4320 of which are the sign matrices of their polar parts
+   Tr|D| = 17.9282, |det A| = 48, |det D| = 576: 360 submatrices, 360 of which are the sign matrices of their polar parts; equivalent to the matrix NEXT of optimal.py: True
+Walsh matrix of order 8, rows and columns 1, 2, 3, 5 removed: the polar part of the complement has 1 zero entries
+Fourier matrix of order 5, r = 1: sqrt(N) Pol(D) = D - 1/(1 + sqrt(N)) (all-one matrix): True; D is the phase matrix of Pol(D): False
+Fourier matrix of order 7, r = 1: sqrt(N) Pol(D) = D - 1/(1 + sqrt(N)) (all-one matrix): True; D is the phase matrix of Pol(D): False
+coefficient of sqrt(N) in N sqrt(N) - Tr|S|, at N = 10^6 + small shift:
+   upper bound, N odd: 0.0858
+   upper bound, N = 2 modulo 4: 0.1716
+   Hadamard designs, N = v = 4n - 1: 0.4990
+   conference matrices: 0.5000, and with a balanced filling: 0.2500
+   complements in a Hadamard matrix of order N + r: 0.9972 at r = 2, and 1.4950 at r = 3
+trivial design (5,1,0): S = 1 - 2M has S S^t = N - 1 + (all-one matrix): True, row sums [3]; optimal matrices modulo the sign changes: (5!)^2/120 = 120
+plane of order 3 (13,4,1): S = 1 - 2M has S S^t = N - 1 + (all-one matrix): True, row sums [5]; optimal matrices modulo the sign changes: (13!)^2/5616 = 6904520663040000
+orbits: 20160/168 = 120, 20160/35 = 576, 20160/280 = 72; 120960/168 = 720, 120960/280 = 432, 120960/360 = 336
+PG(3,3): 40 points and planes, design (40,13,4): True
+   elliptic quadric: 10 points, intersections with the planes [1, 4], crystalline for U_+: True
+   130 lines, 1 pairwise skew lines: 4 points, intersections with the planes [1, 4], crystalline for U_-: True
+   130 lines, 2 pairwise skew lines: 8 points, intersections with the planes [2, 5], crystalline for U_-: True
+   130 lines, 3 pairwise skew lines: 12 points, intersections with the planes [3, 6], crystalline for U_-: True
+   130 lines, 4 pairwise skew lines: 16 points, intersections with the planes [4, 7], crystalline for U_-: True
+   130 lines, 5 pairwise skew lines: 20 points, intersections with the planes [5, 8], crystalline for U_-: True
+   130 lines, 6 pairwise skew lines: 24 points, intersections with the planes [6, 9], crystalline for U_-: True
+   130 lines, 7 pairwise skew lines: 28 points, intersections with the planes [7, 10], crystalline for U_-: True
+   130 lines, 8 pairwise skew lines: 32 points, intersections with the planes [8, 11], crystalline for U_-: True
+   130 lines, 9 pairwise skew lines: 36 points, intersections with the planes [9, 12], crystalline for U_-: True
+   130 lines, 10 pairwise skew lines: 40 points, intersections with the planes [13], crystalline for U_-: True
+PG(2,9): 91 points and lines, design (91,10,1): True
+   Hermitian curve: 28 points, intersections with the lines [1, 4], crystalline for U_+: True
+   Baer subplane: 13 points, intersections with the lines [1, 4], crystalline for U_-: True
+   q = 2: 168 elliptic quadrics and 35 lines in PG(3,q); 280 Hermitian curves and 360 Baer subplanes in PG(2,q^2)
+   q = 3: 8424 elliptic quadrics and 130 lines in PG(3,q); 7020 Hermitian curves and 7560 Baer subplanes in PG(2,q^2)
+   q = 4: 120960 elliptic quadrics and 357 lines in PG(3,q); 68544 Hermitian curves and 70720 Baer subplanes in PG(2,q^2)
+   q = 5: 930000 elliptic quadrics and 806 lines in PG(3,q); 403000 Hermitian curves and 409500 Baer subplanes in PG(2,q^2)
+tensor product of the twisted Fano matrix with the Hadamard matrix of order 2: orthogonal: True, X symmetric: True, eigenvalues of X: -1.4142 -1.4142 4.0000 4.0000 4.0000 4.0000 4.0000 4.0000 4.0000 4.0000 4.0000 4.0000 4.0000 4.0000
+   1-norm 45.171573, and after the rotation of angle 0.05 in the plane of the first 2 eigenvectors: 45.175108, the predicted gain being 0.003535

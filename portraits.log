@@ -1,0 +1,25 @@
+Heawood graph: 14 vertices, 21 edges, degrees [3], girth 6, Hamiltonian cycle point j, line j-1: True, lengths of the edges on this cycle: [1, 5]
+   torus map: the 6 neighbors of a hexagon have the 6 other colors: True
+   torus map: 7 hexagons, 14 vertices, 21 edges, isomorphic to the Heawood graph: True
+   automorphisms of the Fano plane: 168
+Paley biplane: design (11,5,2): True; blocks through the points 0 and 1: [[0, 1, 5, 8, 10], [0, 1, 2, 6, 9]]; automorphisms: 660
+plane of order 3: affine model with 9 + 4 points is a design (13,4,1): True, isomorphic to the cyclic one: True; automorphisms: 5616
+Kummer configuration on the board: design (16,6,2): True, rank modulo 2: 6
+Clebsch graph: regular of degree 5, closed neighborhoods form a design (16,6,2): True, rank modulo 2: 6, isomorphic to the board design: True
+Shrikhande graph: neighborhoods form a design (16,6,2): True, rank modulo 2: 6, isomorphic to the board design: True
+PG(3,2): 15 points ([4, 6, 4, 1] of weights 1, 2, 3, 4), 35 lines, 15 planes with 7 points; points and planes isomorphic to the cyclic design (15,7,3): True
+   the 4 vertices and the center meet the planes in [1, 3] points; 2 opposite edges meet the planes in [2, 4] points, and are disjoint: True
+PG(2,4): 168 hyperovals, classes for the relation of meeting in an even number of points: [56, 56, 56], this is an equivalence relation: True
+PG(2,4): 360 Baer subplanes, classes for the relation of meeting in an odd number of points: [120, 120, 120], this is an equivalence relation: True
+   blocks of the Witt design on 24 points: 21 + 168 + 360 + 210 = 759
+coded aperture mask 13 x 11: 72 open cells out of 143, periodic autocorrelation 72 at the origin and [36] elsewhere
+   design (143,71,35), of order n = 36, with v = 4n - 1: True; 1-norm of U_+ divided by v^1.5: 0.9971
+   design (143,71,35), of order n = 36, with v = 4n - 1: True; 1-norm of U_- divided by v^1.5: 0.9959
+Paley graph of order 5: strongly regular: True; conference matrix of order 6: C C^t = 5: True, 1-norm of C/sqrt(5) divided by N^1.5: 0.9129, best polar iteration from 200 perturbations: 0.9747
+Paley graph of order 9: strongly regular: True, isomorphic to the 3 x 3 rook graph: True; conference matrix of order 10: C C^t = 9: True, 1-norm of C/sqrt(9) divided by N^1.5: 0.9487, best polar iteration from 200 perturbations: 0.9795
+Paley graph of order 13: strongly regular: True; conference matrix of order 14: C C^t = 13: True, 1-norm of C/sqrt(13) divided by N^1.5: 0.9636, best polar iteration from 200 perturbations: 0.9844
+   conference matrix of order 6: [[0, 1, 1, 1, 1, 1], [1, 0, 1, -1, -1, 1], [1, 1, 0, 1, -1, -1], [1, -1, 1, 0, 1, -1], [1, -1, -1, 1, 0, 1], [1, 1, -1, -1, 1, 0]]
+filled conference matrix of order 6: best diagonal [1, 1, 1, -1, -1, -1], Tr|S| = 14.324555, divided by N^1.5: 0.9747, S is the sign matrix of its polar part: True; characteristic polynomial of S S^t as expected: True
+filled conference matrix of order 10: best diagonal [1, 1, 1, 1, 1, -1, -1, -1, -1, -1], Tr|S| = 30.975612, divided by N^1.5: 0.9795, S is the sign matrix of its polar part: True
+filled conference matrix of order 14: best diagonal [1, 1, 1, 1, -1, 1, 1, 1, -1, -1, -1, -1, -1, -1], Tr|S| = 51.593953, divided by N^1.5: 0.9849, S is the sign matrix of its polar part: True; characteristic polynomial of S S^t as expected: True
+   S = [[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], [1, 1, 1, -1, 1, 1, -1, -1, -1, -1, 1, 1, -1, 1], [1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, 1, 1, -1], [1, -1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, 1, 1], [1, 1, -1, 1, -1, 1, -1, 1, 1, -1, -1, -1, -1, 1], [1, 1, 1, -1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1], [1, -1, 1, 1, -1, 1, 1, 1, -1, 1, 1, -1, -1, -1], [1, -1, -1, 1, 1, -1, 1, 1, 1, -1, 1, 1, -1, -1], [1, -1, -1, -1, 1, 1, -1, 1, -1, 1, -1, 1, 1, -1], [1, -1, -1, -1, -1, 1, 1, -1, 1, -1, 1, -1, 1, 1], [1, 1, -1, -1, -1, -1, 1, 1, -1, 1, -1, 1, -1, 1], [1, 1, 1, -1, -1, -1, -1, 1, 1, -1, 1, -1, 1, -1], [1, -1, 1, 1, -1, -1, -1, -1, 1, 1, -1, 1, -1, 1], [1, 1, -1, 1, 1, -1, -1, -1, -1, 1, 1, -1, 1, -1]]

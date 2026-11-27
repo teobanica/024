@@ -1,0 +1,4 @@
+Fano, plain        second moment 7.000000 (N=7), fourth moment 109.818730, formula 109.818730
+Fano, twisted      second moment 7.000000 (N=7), fourth moment 112.589434, formula 112.589434
+random, order 7    second moment 7.000000 (N=7), fourth moment 114.942527, formula 114.942527
+random, order 10   second moment 10.000000 (N=10), fourth moment 250.295970, formula 250.295970

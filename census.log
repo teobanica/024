@@ -1,0 +1,13 @@
+N=3, all, 16 sign matrices: plain 6, neutral 0, twisted 0; best norm/N^1.5: plain 0.962250, neutral 0.000000, twisted 0.000000; neutral with only 1 of the 2 matrices fitting: 0 (0s)
+N=4, all, 512 sign matrices: plain 78, neutral 0, twisted 0; best norm/N^1.5: plain 1.000000, neutral 0.000000, twisted 0.000000; neutral with only 1 of the 2 matrices fitting: 0 (0s)
+N=5, all, 65536 sign matrices: plain 7560, neutral 1800, twisted 0; best norm/N^1.5: plain 0.983870, neutral 0.874746, twisted 0.000000; neutral with only 1 of the 2 matrices fitting: 0 (0s)
+N=6, all, 33554432 sign matrices: plain 3407760, neutral 415800, twisted 0; best norm/N^1.5: plain 0.974663, neutral 0.905883, twisted 0.000000; neutral with only 1 of the 2 matrices fitting: 0 (300s)
+N=7, sample, 4194304 sign matrices: plain 143157, neutral 6569, twisted 4913; best norm/N^1.5: plain 0.970319, neutral 0.900245, twisted 0.877497; neutral with only 1 of the 2 matrices fitting: 7686 (45s)
+   best twisted: singular values [3.8872 3.411  2.9798 2.6459 2.     1.5279 0.2003]
+   S = [[-1, 1, -1, 1, 1, -1, -1], [-1, -1, -1, -1, 1, 1, 1], [-1, 1, 1, -1, -1, -1, 1], [1, 1, -1, -1, -1, 1, -1], [-1, -1, -1, -1, -1, 1, -1], [-1, 1, -1, 1, 1, 1, 1], [1, -1, 1, 1, -1, 1, -1]]
+N=8, sample, 4194304 sign matrices: plain 50773, neutral 829, twisted 1923; best norm/N^1.5: plain 0.966816, neutral 0.914149, twisted 0.908578; neutral with only 1 of the 2 matrices fitting: 3194 (64s)
+   best twisted: singular values [3.9697 3.6108 3.1884 3.0791 2.5894 2.201  2.     0.0798]
+   S = [[1, 1, -1, -1, 1, -1, 1, 1], [-1, 1, 1, 1, 1, 1, 1, -1], [-1, -1, 1, 1, 1, -1, -1, 1], [1, 1, -1, 1, 1, -1, -1, -1], [1, -1, -1, 1, -1, 1, 1, 1], [1, 1, 1, -1, -1, -1, -1, -1], [-1, 1, -1, -1, -1, 1, -1, 1], [-1, -1, -1, -1, 1, -1, -1, -1]]
+N=9, sample, 4194304 sign matrices: plain 16939, neutral 65, twisted 491; best norm/N^1.5: plain 0.961544, neutral 0.916951, twisted 0.909114; neutral with only 1 of the 2 matrices fitting: 676 (83s)
+   best twisted: singular values [4.2316 4.0405 3.5757 3.4373 2.8581 2.4344 2.1102 1.9019 0.0436]
+   S = [[1, -1, -1, -1, -1, -1, 1, -1, -1], [1, 1, 1, 1, -1, 1, -1, -1, 1], [1, -1, 1, -1, 1, -1, -1, -1, 1], [-1, 1, -1, -1, -1, -1, -1, 1, 1], [-1, -1, 1, 1, 1, -1, -1, -1, -1], [1, -1, -1, 1, -1, -1, -1, -1, 1], [1, -1, 1, -1, -1, 1, -1, 1, -1], [1, 1, -1, 1, 1, -1, -1, 1, 1], [1, 1, 1, -1, -1, -1, -1, -1, -1]]

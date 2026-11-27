@@ -1,0 +1,6 @@
+FIVE: characteristic polynomial of S S^t as expected: True; Tr|S| = 4 sqrt(2) + sqrt(17) = 9.779960 (numerically 9.779960), divided by N^1.5: 0.874746; S is the sign matrix of both the matrices U_+, U_-: True
+SIX: characteristic polynomial of S S^t as expected: True; Tr|S| = 8 + 2 sqrt(10) = 14.324555 (numerically 14.324555), divided by N^1.5: 0.974663; S is the sign matrix of its polar part: True
+SEVEN: characteristic polynomial of S S^t as expected: True; Tr|S| = 1 + 12 sqrt(2) = 17.970563 (numerically 17.970563), divided by N^1.5: 0.970319; S is the sign matrix of its polar part: True
+NEXT: characteristic polynomial of S S^t as expected: True; Tr|S| = 11 + 4 sqrt(3) = 17.928203 (numerically 17.928203), divided by N^1.5: 0.968032; S is the sign matrix of its polar part: True
+NINE: characteristic polynomial of S S^t as expected: True; Tr|S| = 2 + 12 sqrt(2) + sqrt(57) = 26.520397 (numerically 26.520397), divided by N^1.5: 0.982237; S is the sign matrix of its polar part: True
+ELEVEN: characteristic polynomial of S S^t as expected: True; Tr|S| = 2 + 8 sqrt(3) + sqrt(41) + 4 sqrt(6 + 2 sqrt(7)) = 35.700663 (numerically 35.700663), divided by N^1.5: 0.978560; S is the sign matrix of its polar part: True

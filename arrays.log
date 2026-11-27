@@ -1,0 +1,17 @@
+Fano plane (7,3,1)         crystalline states 2, predicted T_c = 0.2187, top values of Omega/N: 1.00000 0.87635 0.84544 0.71429
+    specific heat maximum 0.8296 at T = 0.220, where m = 0.9406
+Paley biplane (11,5,2)     crystalline states 2, predicted T_c = 0.2027, top values of Omega/N: 1.00000 0.92439 0.88366 0.86183
+    specific heat maximum 0.8387 at T = 0.180, where m = 0.9582
+    specific heat maximum 0.4359 at T = 0.414, where m = 0.8341
+plane of order 3 (13,4,1)  crystalline states 2, predicted T_c = 0.1986, top values of Omega/N: 1.00000 0.90781 0.88683 0.86303
+    specific heat maximum 1.1632 at T = 0.188, where m = 0.9529
+    specific heat maximum 0.3966 at T = 0.480, where m = 0.8013
+PG(3,2) (15,7,3)           crystalline states 338, predicted T_c = 0.4089, top values of Omega/N: 1.00000 0.92000 0.86667 0.84000
+    specific heat maximum 1.0060 at T = 0.414, where m = 0.8999
+Paley (19,9,4)             crystalline states 2, predicted T_c = 0.1917, top values of Omega/N: 1.00000 0.90405 0.90201 0.89474
+    specific heat maximum 1.7056 at T = 0.194, where m = 0.9486
+    specific heat maximum 0.3764 at T = 0.440, where m = 0.8075
+plane of order 4 (21,5,1)  crystalline states 898, predicted T_c = 0.3547, top values of Omega/N: 1.00000 0.90476 0.87302 0.84127
+    specific heat maximum 1.3535 at T = 0.354, where m = 0.9143
+Paley (23,11,5)            crystalline states 2, predicted T_c = 0.1892, top values of Omega/N: 1.00000 0.93037 0.92766 0.91684
+    specific heat maximum 1.5994 at T = 0.184, where m = 0.9541

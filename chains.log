@@ -1,0 +1,334 @@
+random circulant sign matrices: Tr|S| equals the sum of the |DFT|, largest error 3.6e-14; the polar part is circulant: True
+Fano plane (7,3,1): the incidence matrix is circulant: True
+Paley biplane (11,5,2): the incidence matrix is circulant: True
+plane of order 3 (13,4,1): the incidence matrix is circulant: True
+PG(3,2) (15,7,3): the incidence matrix is circulant: True
+Paley (19,9,4): the incidence matrix is circulant: True
+plane of order 4 (21,5,1): the incidence matrix is circulant: True
+Paley (23,11,5): the incidence matrix is circulant: True
+plane of order 5 (31,6,1): the incidence matrix is circulant: True
+N = 5: one flipped spin: energy 11.000000 = 3N - 4: True, fixed point: True; alternating chain: energy 9.944272 = sum of 1/|cos(k pi/N)|: True, fixed point: True, polar part with entries (-1)^j/(N cos(j pi/N)): True; energy divided by N log N: 1.2357
+N = 7: one flipped spin: energy 17.000000 = 3N - 4: True, fixed point: True; alternating chain: energy 15.415502 = sum of 1/|cos(k pi/N)|: True, fixed point: True, polar part with entries (-1)^j/(N cos(j pi/N)): True; energy divided by N log N: 1.1317
+N = 9: one flipped spin: energy 23.000000 = 3N - 4: True, fixed point: True; alternating chain: energy 21.256711 = sum of 1/|cos(k pi/N)|: True, fixed point: True, polar part with entries (-1)^j/(N cos(j pi/N)): True; energy divided by N log N: 1.0749
+N = 11: one flipped spin: energy 29.000000 = 3N - 4: True, fixed point: True; alternating chain: energy 27.383734 = sum of 1/|cos(k pi/N)|: True, fixed point: True, polar part with entries (-1)^j/(N cos(j pi/N)): True; energy divided by N log N: 1.0382
+N = 13: one flipped spin: energy 35.000000 = 3N - 4: True, fixed point: True; alternating chain: energy 33.743816 = sum of 1/|cos(k pi/N)|: True, fixed point: True, polar part with entries (-1)^j/(N cos(j pi/N)): True; energy divided by N log N: 1.0120
+N = 101: one flipped spin: energy 299.000000 = 3N - 4: True, fixed point: True; alternating chain: energy 393.961012 = sum of 1/|cos(k pi/N)|: True, fixed point: True, polar part with entries (-1)^j/(N cos(j pi/N)): True; energy divided by N log N: 0.8452
+p = 5 = 1 (4): Legendre sequence, energy 9.944272 = 1 + (p-1) sqrt(p): True, fixed point: True, polar part (all-one + sqrt(p) Q)/p: True
+p = 7 = 3 (4): Legendre sequence, energy 17.970563 = 1 + (p-1) sqrt(p+1): True, fixed point: True
+p = 11 = 3 (4): Legendre sequence, energy 35.641016 = 1 + (p-1) sqrt(p+1): True, fixed point: True
+p = 13 = 1 (4): Legendre sequence, energy 44.266615 = 1 + (p-1) sqrt(p): True, fixed point: True, polar part (all-one + sqrt(p) Q)/p: True
+p = 17 = 1 (4): Legendre sequence, energy 66.969690 = 1 + (p-1) sqrt(p): True, fixed point: True, polar part (all-one + sqrt(p) Q)/p: True
+p = 19 = 3 (4): Legendre sequence, energy 81.498447 = 1 + (p-1) sqrt(p+1): True, fixed point: True
+p = 23 = 3 (4): Legendre sequence, energy 108.777549 = 1 + (p-1) sqrt(p+1): True, fixed point: True
+p = 29 = 1 (4): Legendre sequence, energy 151.784615 = 1 + (p-1) sqrt(p): True, fixed point: True, polar part (all-one + sqrt(p) Q)/p: True
+p = 37 = 1 (4): Legendre sequence, energy 219.979451 = 1 + (p-1) sqrt(p): True, fixed point: True, polar part (all-one + sqrt(p) Q)/p: True
+p = 41 = 1 (4): Legendre sequence, energy 257.124969 = 1 + (p-1) sqrt(p): True, fixed point: True, polar part (all-one + sqrt(p) Q)/p: True
+q = 9: Paley graph, S = 1 + Q: energy 25.000000 = 1 + 8 sqrt(9), fixed point: True, polar part (all-one + 3Q)/9: True
+N = 3: largest energy 5.000000, divided by N^1.5: 0.9623, attained by 6 sequences, such as +-+; sign matrix of its polar part: True
+N = 4: largest energy 8.000000, divided by N^1.5: 1.0000, attained by 8 sequences, such as +-++; sign matrix of its polar part: True
+N = 5: largest energy 11.000000, divided by N^1.5: 0.9839, attained by 10 sequences, such as +-+++; sign matrix of its polar part: True
+N = 6: largest energy 14.000000, divided by N^1.5: 0.9526, attained by 24 sequences, such as +-++++; sign matrix of its polar part: True
+N = 7: largest energy 17.970563, divided by N^1.5: 0.9703, attained by 28 sequences, such as +--+-++; sign matrix of its polar part: True
+N = 8: largest energy 21.856406, divided by N^1.5: 0.9659, attained by 32 sequences, such as +--+-+++; sign matrix of its polar part: True
+N = 9: largest energy 25.685127, divided by N^1.5: 0.9513, attained by 108 sequences, such as +--++-+++; sign matrix of its polar part: True
+N = 10: largest energy 29.713564, divided by N^1.5: 0.9396, attained by 160 sequences, such as +-+--+++++; sign matrix of its polar part: True
+N = 11: largest energy 35.641016, divided by N^1.5: 0.9769, attained by 44 sequences, such as +-++-+---++; sign matrix of its polar part: True
+N = 12: largest energy 40.970563, divided by N^1.5: 0.9856, attained by 96 sequences, such as +++--+-+++-+; sign matrix of its polar part: True
+N = 13: largest energy 46.569219, divided by N^1.5: 0.9935, attained by 104 sequences, such as +-+-++--+++++; sign matrix of its polar part: True
+N = 14: largest energy 50.970563, divided by N^1.5: 0.9730, attained by 112 sequences, such as +++++++--++-+-; sign matrix of its polar part: True
+N = 15: largest energy 57.101580, divided by N^1.5: 0.9829, attained by 480 sequences, such as ++-----+--+-+-+; sign matrix of its polar part: True
+N = 16: largest energy 62.210655, divided by N^1.5: 0.9720, attained by 256 sequences, such as +--+-+--++--++++; sign matrix of its polar part: True
+N = 17: largest energy 68.348931, divided by N^1.5: 0.9751, attained by 544 sequences, such as +--+-+--++--+++++; sign matrix of its polar part: True
+N = 18: largest energy 74.276500, divided by N^1.5: 0.9726, attained by 1296 sequences, such as +---++-+-+++-+++++; sign matrix of its polar part: True
+N = 19: largest energy 81.795058, divided by N^1.5: 0.9876, attained by 684 sequences, such as +---++-+-+--++-++++; sign matrix of its polar part: True
+N = 20: largest energy 88.000000, divided by N^1.5: 0.9839, attained by 200 sequences, such as +--++-+-+-++--++++++; sign matrix of its polar part: True
+N = 21: largest energy 94.749016, divided by N^1.5: 0.9846, attained by 84 sequences, such as +---+-+++-++-++++-+++; sign matrix of its polar part: True
+N = 22: largest energy 100.962148, divided by N^1.5: 0.9784, attained by 880 sequences, such as +----++-+-+-++--++++++; sign matrix of its polar part: True
+N = 23: largest energy 108.777549, divided by N^1.5: 0.9862, attained by 92 sequences, such as +----+-+--++--++-+-++++; sign matrix of its polar part: True
+N = 24: largest energy 116.736645, divided by N^1.5: 0.9929, attained by 768 sequences, such as +---+-++--+-+--+++-+++++; sign matrix of its polar part: True
+N = 25: largest energy 123.240454, divided by N^1.5: 0.9859, attained by 1000 sequences, such as +---++-+-+--++-+--+++++++; sign matrix of its polar part: True
+N = 26: largest energy 130.472673, divided by N^1.5: 0.9841, attained by 1248 sequences, such as +---++++-++--+--+-+-++++++; sign matrix of its polar part: True
+N = 27: largest energy 138.616051, divided by N^1.5: 0.9880, attained by 1944 sequences, such as +--+-+-++---++-+--++-++++++; sign matrix of its polar part: True
+N = 28: largest energy 145.911407, divided by N^1.5: 0.9848, attained by 2688 sequences, such as +--+-+++++---+-+---++-++++++; sign matrix of its polar part: True
+N = 29: largest energy 153.895395, divided by N^1.5: 0.9854, attained by 1624 sequences, such as +--+-++--+-+-+-++---++-++++++; sign matrix of its polar part: True
+N = 30: largest energy 161.851190, divided by N^1.5: 0.9850, attained by 960 sequences, such as +---+++-+-+-++-+--++--++++++++; sign matrix of its polar part: True
+N = 13: specific heat per spin, maximum 0.2152 at T = 0.58
+N = 19: specific heat per spin, maximum 0.2192 at T = 0.54
+N = 23: specific heat per spin, maximum 0.1500 at T = 0.58
+N = 6: 2 circulant blocks, largest energy 14.324555 (Tr|M| = 14.324555), upper bound 14.324555, attained: True, by a = +++, b = ++-; sign matrix of its polar part: True
+N = 10: 2 circulant blocks, largest energy 31.112698 (Tr|M| = 31.112698), upper bound 31.112698, attained: True, by a = ++++-, b = +++-+; sign matrix of its polar part: True
+N = 14: 2 circulant blocks, largest energy 51.767258 (Tr|M| = 51.767258), upper bound 51.767258, attained: True, by a = ++++++-, b = +++-+--; sign matrix of its polar part: True
+N = 18: 2 circulant blocks, largest energy 75.661904 (Tr|M| = 75.661904), upper bound 75.661904, attained: True, by a = +++++++--, b = +++-++-+-; sign matrix of its polar part: True
+N = 22: 2 circulant blocks, largest energy 102.210039 (Tr|M| = 102.210039), upper bound 102.404200, attained: False, by a = ++++++-+---, b = ++++--++-+-; sign matrix of its polar part: True
+N = 26: 2 circulant blocks, largest energy 131.717643 (Tr|M| = 131.717643), upper bound 131.717643, attained: True, by a = ++++++++-++--, b = ++++--+-+-+--; sign matrix of its polar part: True
+N = 6: 2 autocorrelation vectors having a complement; a = +++, b = +-+; S S^t has diagonal blocks N - 2 + 2 (all-one), and vanishes elsewhere: True; Tr|S| = 14.324555
+N = 10: 1 autocorrelation vectors having a complement; a = +-+++, b = +-+++; S S^t has diagonal blocks N - 2 + 2 (all-one), and vanishes elsewhere: True; Tr|S| = 31.112698
+N = 14: 2 autocorrelation vectors having a complement; a = +-+++++, b = +--+-++; S S^t has diagonal blocks N - 2 + 2 (all-one), and vanishes elsewhere: True; Tr|S| = 51.767258
+N = 18: 6 autocorrelation vectors having a complement; a = +--++++++, b = +-+-++-++; S S^t has diagonal blocks N - 2 + 2 (all-one), and vanishes elsewhere: True; Tr|S| = 75.661904
+N = 26: 5 autocorrelation vectors having a complement; a = +--++-+++++++, b = +--+-+-+--+++; S S^t has diagonal blocks N - 2 + 2 (all-one), and vanishes elsewhere: True; Tr|S| = 131.717643
+N = 30: 12 autocorrelation vectors having a complement; a = +--++-+-+++++++, b = +--+-+-++--++++; S S^t has diagonal blocks N - 2 + 2 (all-one), and vanishes elsewhere: True; Tr|S| = 163.393620
+N = 38: 60 autocorrelation vectors having a complement; a = +--+-+-++--++++++++, b = +--+-+++-+--+++-+++; S S^t has diagonal blocks N - 2 + 2 (all-one), and vanishes elsewhere: True; Tr|S| = 233.204651
+N = 42: 176 autocorrelation vectors having a complement; a = +---+++--++-+++++++++, b = +--+--++-+-+-+--+-+++; S S^t has diagonal blocks N - 2 + 2 (all-one), and vanishes elsewhere: True; Tr|S| = 271.092983
+N = 46: 374 autocorrelation vectors having a complement; a = +----+++-++--++++++++++, b = +--++-+--++-+-++-+-+-++; S S^t has diagonal blocks N - 2 + 2 (all-one), and vanishes elsewhere: True; Tr|S| = 310.836648
+N = 50: 530 autocorrelation vectors having a complement; a = +---+--+++--+-++-++++++++, b = +--+-++-+++-+-+-+++--++++; S S^t has diagonal blocks N - 2 + 2 (all-one), and vanishes elsewhere: True; Tr|S| = 352.352745
+quadratic chains: energy N sqrt(N) at any N <= 30
+N = 3: 400 runs out of 400 end at energy N sqrt(N), smallest final ratio 1.000000000, number of distinct limits with s_0 = s_1 = 1: 2
+N = 4: 400 runs out of 400 end at energy N sqrt(N), smallest final ratio 1.000000000, number of distinct limits with s_0 = s_1 = 1: 274
+N = 5: 400 runs out of 400 end at energy N sqrt(N), smallest final ratio 1.000000000, number of distinct limits with s_0 = s_1 = 1: 4
+N = 6: 400 runs out of 400 end at energy N sqrt(N), smallest final ratio 1.000000000, number of distinct limits with s_0 = s_1 = 1: 8
+N = 7: 400 runs out of 400 end at energy N sqrt(N), smallest final ratio 1.000000000, number of distinct limits with s_0 = s_1 = 1: 88
+N = 8: 400 runs out of 400 end at energy N sqrt(N), smallest final ratio 1.000000000, number of distinct limits with s_0 = s_1 = 1: 129
+N = 9: 400 runs out of 400 end at energy N sqrt(N), smallest final ratio 1.000000000, number of distinct limits with s_0 = s_1 = 1: 189
+N = 10: 400 runs out of 400 end at energy N sqrt(N), smallest final ratio 1.000000000, number of distinct limits with s_0 = s_1 = 1: 209
+N = 11: 381 runs out of 400 end at energy N sqrt(N), smallest final ratio 0.999999935, number of distinct limits with s_0 = s_1 = 1: 330
+N = 12: 374 runs out of 400 end at energy N sqrt(N), smallest final ratio 0.985598560, number of distinct limits with s_0 = s_1 = 1: 298
+N = 13: 373 runs out of 400 end at energy N sqrt(N), smallest final ratio 0.999999923, number of distinct limits with s_0 = s_1 = 1: 341
+N = 14: 386 runs out of 400 end at energy N sqrt(N), smallest final ratio 0.999924633, number of distinct limits with s_0 = s_1 = 1: 368
+N = 15: 365 runs out of 400 end at energy N sqrt(N), smallest final ratio 0.997039428, number of distinct limits with s_0 = s_1 = 1: 352
+N = 16: 301 runs out of 400 end at energy N sqrt(N), smallest final ratio 0.999005851, number of distinct limits with s_0 = s_1 = 1: 299
+N = 11: 1500 runs, 0 classes of local maximizers of the chain energy which are not perfect, on 0 energy levels, 0 of them with no escape direction
+N = 12: 1500 runs, 1 classes of local maximizers of the chain energy which are not perfect, on 1 energy levels, 0 of them with no escape direction
+   ratio 0.9963575,   34 runs, |transform| between 3.0351 and 3.9984: inertia (negative, zero, positive) = (109, 23, 12), smallest positive eigenvalue 0.039526
+N = 13: 1500 runs, 0 classes of local maximizers of the chain energy which are not perfect, on 0 energy levels, 0 of them with no escape direction
+N = 14: 1500 runs, 1 classes of local maximizers of the chain energy which are not perfect, on 1 energy levels, 0 of them with no escape direction
+   ratio 0.9999246,   10 runs, |transform| between 3.6956 and 3.8236: inertia (negative, zero, positive) = (165, 27, 4), smallest positive eigenvalue 0.003550
+N = 15: 1500 runs, 8 classes of local maximizers of the chain energy which are not perfect, on 6 energy levels, 0 of them with no escape direction
+   ratio 0.9970394,    4 runs, |transform| between 3.4370 and 4.5892: inertia (negative, zero, positive) = (180, 29, 16), smallest positive eigenvalue 0.059093
+   ratio 0.9970394,    1 runs, |transform| between 3.5619 and 4.5783: inertia (negative, zero, positive) = (180, 29, 16), smallest positive eigenvalue 0.039440
+   ratio 0.9983282,   11 runs, |transform| between 3.5535 and 4.3666: inertia (negative, zero, positive) = (182, 29, 14), smallest positive eigenvalue 0.113727
+   ratio 0.9983282,   11 runs, |transform| between 3.5912 and 4.3265: inertia (negative, zero, positive) = (184, 29, 12), smallest positive eigenvalue 0.024812
+   ratio 0.9985333,   17 runs, |transform| between 3.5388 and 4.2309: inertia (negative, zero, positive) = (186, 29, 10), smallest positive eigenvalue 0.061254
+   ratio 0.9997393,    2 runs, |transform| between 3.7347 and 4.0727: inertia (negative, zero, positive) = (190, 29, 6), smallest positive eigenvalue 0.019371
+   ratio 0.9997583,   11 runs, |transform| between 3.7547 and 4.0979: inertia (negative, zero, positive) = (186, 29, 10), smallest positive eigenvalue 0.001561
+   ratio 0.9999700,    6 runs, |transform| between 3.8363 and 3.9209: inertia (negative, zero, positive) = (184, 29, 12), smallest positive eigenvalue 0.001186
+N = 16: 1500 runs, 21 classes of local maximizers of the chain energy which are not perfect, on 15 energy levels, 1 of them with no escape direction
+   ratio 0.9968086,    9 runs, |transform| between 3.6470 and 4.7859: inertia (negative, zero, positive) = (206, 31, 19), smallest positive eigenvalue 0.008254
+   ratio 0.9987461,    1 runs, |transform| between 3.7611 and 4.3915: inertia (negative, zero, positive) = (211, 31, 14), smallest positive eigenvalue 0.014904
+   ratio 0.9990059,   15 runs, |transform| between 3.6977 and 4.3750: inertia (negative, zero, positive) = (213, 31, 12), smallest positive eigenvalue 0.034724
+   ratio 0.9992522,   22 runs, |transform| between 3.7727 and 4.2969: inertia (negative, zero, positive) = (218, 31, 7), smallest positive eigenvalue 0.084674
+   ratio 0.9992522,   30 runs, |transform| between 3.8258 and 4.3795: inertia (negative, zero, positive) = (211, 31, 14), smallest positive eigenvalue 0.002634
+   ratio 0.9997159,    2 runs, |transform| between 3.8291 and 4.1826: inertia (negative, zero, positive) = (222, 31, 3), smallest positive eigenvalue 0.016583
+   ratio 0.9997219,   16 runs, |transform| between 3.8603 and 4.1506: inertia (negative, zero, positive) = (217, 31, 8), smallest positive eigenvalue 0.033992
+   ratio 0.9997219,   21 runs, |transform| between 3.8630 and 4.2202: inertia (negative, zero, positive) = (217, 31, 8), smallest positive eigenvalue 0.004807
+   ratio 0.9999027,    7 runs, |transform| between 3.9261 and 4.1346: inertia (negative, zero, positive) = (219, 31, 6), smallest positive eigenvalue 0.013491
+   ratio 0.9999295,    9 runs, |transform| between 3.9010 and 4.0790: inertia (negative, zero, positive) = (224, 31, 1), smallest positive eigenvalue 0.005758
+   ratio 0.9999295,    6 runs, |transform| between 3.9296 and 4.1209: inertia (negative, zero, positive) = (220, 31, 5), smallest positive eigenvalue 0.001814
+   ratio 0.9999373,   10 runs, |transform| between 3.9310 and 4.0998: inertia (negative, zero, positive) = (221, 31, 4), smallest positive eigenvalue 0.026971
+   ratio 0.9999373,   13 runs, |transform| between 3.9355 and 4.0722: inertia (negative, zero, positive) = (220, 31, 5), smallest positive eigenvalue 0.015774
+   ratio 0.9999470,    4 runs, |transform| between 3.9431 and 4.0683: inertia (negative, zero, positive) = (223, 31, 2), smallest positive eigenvalue 0.004245
+   ratio 0.9999672,    4 runs, |transform| between 3.9408 and 4.0626: inertia (negative, zero, positive) = (223, 31, 2), smallest positive eigenvalue 0.016265
+   ratio 0.9999744,   32 runs, |transform| between 3.9556 and 4.0627: inertia (negative, zero, positive) = (223, 31, 2), smallest positive eigenvalue 0.002782
+   ratio 0.9999869,    2 runs, |transform| between 3.9756 and 4.0504: inertia (negative, zero, positive) = (222, 31, 3), smallest positive eigenvalue 0.004828
+   ratio 0.9999881,   11 runs, |transform| between 3.9664 and 4.0375: inertia (negative, zero, positive) = (221, 31, 4), smallest positive eigenvalue 0.004424
+   ratio 0.9999881,   12 runs, |transform| between 3.9673 and 4.0385: inertia (negative, zero, positive) = (221, 31, 4), smallest positive eigenvalue 0.002708
+   ratio 0.9999908,   24 runs, |transform| between 3.9753 and 4.0346: inertia (negative, zero, positive) = (225, 31, 0), smallest positive eigenvalue 0.000000
+   ratio 0.9999908,   17 runs, |transform| between 3.9795 and 4.0463: inertia (negative, zero, positive) = (223, 31, 2), smallest positive eigenvalue 0.001443
+N = 17: 1500 runs, 9 classes of local maximizers of the chain energy which are not perfect, on 7 energy levels, 2 of them with no escape direction
+   ratio 0.9972459,    2 runs, |transform| between 3.7019 and 4.7026: inertia (negative, zero, positive) = (236, 33, 20), smallest positive eigenvalue 0.019714
+   ratio 0.9987923,    9 runs, |transform| between 3.8235 and 4.5870: inertia (negative, zero, positive) = (238, 33, 18), smallest positive eigenvalue 0.006537
+   ratio 0.9994366,    9 runs, |transform| between 3.9374 and 4.4485: inertia (negative, zero, positive) = (244, 33, 12), smallest positive eigenvalue 0.007276
+   ratio 0.9997262,    8 runs, |transform| between 3.9946 and 4.3476: inertia (negative, zero, positive) = (246, 33, 10), smallest positive eigenvalue 0.030290
+   ratio 0.9999671,    2 runs, |transform| between 4.0774 and 4.1733: inertia (negative, zero, positive) = (244, 33, 12), smallest positive eigenvalue 0.003669
+   ratio 0.9999978,   14 runs, |transform| between 4.1067 and 4.1413: inertia (negative, zero, positive) = (252, 33, 4), smallest positive eigenvalue 0.000267
+   ratio 0.9999997,    8 runs, |transform| between 4.1177 and 4.1303: inertia (negative, zero, positive) = (256, 33, 0), smallest positive eigenvalue 0.000000
+   ratio 0.9999997,    9 runs, |transform| between 4.1187 and 4.1294: inertia (negative, zero, positive) = (256, 33, 0), smallest positive eigenvalue 0.000000
+   ratio 0.9999997,   36 runs, |transform| between 4.1182 and 4.1280: inertia (negative, zero, positive) = (254, 33, 2), smallest positive eigenvalue 0.000903
+N = 18: 1500 runs, 118 classes of local maximizers of the chain energy which are not perfect, on 67 energy levels, 6 of them with no escape direction
+   ratio 0.9977215,    1 runs, |transform| between 3.8759 and 4.8309: inertia (negative, zero, positive) = (266, 35, 23), smallest positive eigenvalue 0.037581
+   ratio 0.9980230,    2 runs, |transform| between 3.9085 and 4.6267: inertia (negative, zero, positive) = (263, 35, 26), smallest positive eigenvalue 0.015763
+   ratio 0.9991017,    2 runs, |transform| between 4.0386 and 4.6787: inertia (negative, zero, positive) = (270, 35, 19), smallest positive eigenvalue 0.022666
+   ratio 0.9992976,    3 runs, |transform| between 3.9741 and 4.6334: inertia (negative, zero, positive) = (276, 35, 13), smallest positive eigenvalue 0.014553
+   ratio 0.9992976,    3 runs, |transform| between 3.9864 and 4.5716: inertia (negative, zero, positive) = (274, 35, 15), smallest positive eigenvalue 0.025900
+   ratio 0.9993291,    2 runs, |transform| between 3.9969 and 4.5668: inertia (negative, zero, positive) = (271, 35, 18), smallest positive eigenvalue 0.004815
+   ratio 0.9993291,    4 runs, |transform| between 4.0198 and 4.6197: inertia (negative, zero, positive) = (274, 35, 15), smallest positive eigenvalue 0.003061
+   ratio 0.9994212,    2 runs, |transform| between 4.0022 and 4.4964: inertia (negative, zero, positive) = (281, 35, 8), smallest positive eigenvalue 0.020991
+   ratio 0.9995010,    4 runs, |transform| between 4.0309 and 4.5209: inertia (negative, zero, positive) = (277, 35, 12), smallest positive eigenvalue 0.040642
+   ratio 0.9995110,    5 runs, |transform| between 4.0544 and 4.5028: inertia (negative, zero, positive) = (278, 35, 11), smallest positive eigenvalue 0.009615
+   ratio 0.9995110,    4 runs, |transform| between 4.0704 and 4.5638: inertia (negative, zero, positive) = (274, 35, 15), smallest positive eigenvalue 0.003185
+   ratio 0.9995611,    1 runs, |transform| between 4.1111 and 4.5206: inertia (negative, zero, positive) = (280, 35, 9), smallest positive eigenvalue 0.002481
+   ratio 0.9995709,    3 runs, |transform| between 4.0196 and 4.5040: inertia (negative, zero, positive) = (272, 35, 17), smallest positive eigenvalue 0.000732
+   ratio 0.9995709,    4 runs, |transform| between 4.0540 and 4.5594: inertia (negative, zero, positive) = (276, 35, 13), smallest positive eigenvalue 0.004069
+   ratio 0.9995763,    3 runs, |transform| between 4.0815 and 4.5236: inertia (negative, zero, positive) = (280, 35, 9), smallest positive eigenvalue 0.002309
+   ratio 0.9995763,    1 runs, |transform| between 4.0896 and 4.5878: inertia (negative, zero, positive) = (272, 35, 17), smallest positive eigenvalue 0.003146
+   ratio 0.9996098,    3 runs, |transform| between 4.0884 and 4.5032: inertia (negative, zero, positive) = (283, 35, 6), smallest positive eigenvalue 0.023262
+   ratio 0.9996098,    3 runs, |transform| between 4.0958 and 4.5347: inertia (negative, zero, positive) = (281, 35, 8), smallest positive eigenvalue 0.021790
+   ratio 0.9996173,    3 runs, |transform| between 4.0866 and 4.4656: inertia (negative, zero, positive) = (275, 35, 14), smallest positive eigenvalue 0.002235
+   ratio 0.9996270,    1 runs, |transform| between 4.0384 and 4.4294: inertia (negative, zero, positive) = (280, 35, 9), smallest positive eigenvalue 0.040386
+   ratio 0.9996270,    4 runs, |transform| between 4.0725 and 4.4737: inertia (negative, zero, positive) = (273, 35, 16), smallest positive eigenvalue 0.020231
+   ratio 0.9997122,    3 runs, |transform| between 4.0611 and 4.5232: inertia (negative, zero, positive) = (278, 35, 11), smallest positive eigenvalue 0.006039
+   ratio 0.9997122,    5 runs, |transform| between 4.0671 and 4.4016: inertia (negative, zero, positive) = (273, 35, 16), smallest positive eigenvalue 0.002789
+   ratio 0.9997214,    2 runs, |transform| between 4.0717 and 4.4448: inertia (negative, zero, positive) = (273, 35, 16), smallest positive eigenvalue 0.011401
+   ratio 0.9997214,    2 runs, |transform| between 4.0939 and 4.4390: inertia (negative, zero, positive) = (285, 35, 4), smallest positive eigenvalue 0.033663
+   ratio 0.9997507,    1 runs, |transform| between 4.0414 and 4.4593: inertia (negative, zero, positive) = (279, 35, 10), smallest positive eigenvalue 0.029890
+   ratio 0.9997507,    1 runs, |transform| between 4.0747 and 4.3995: inertia (negative, zero, positive) = (280, 35, 9), smallest positive eigenvalue 0.006671
+   ratio 0.9997568,    2 runs, |transform| between 4.0724 and 4.4416: inertia (negative, zero, positive) = (279, 35, 10), smallest positive eigenvalue 0.000788
+   ratio 0.9997568,    5 runs, |transform| between 4.0917 and 4.4204: inertia (negative, zero, positive) = (283, 35, 6), smallest positive eigenvalue 0.012597
+   ratio 0.9997639,    5 runs, |transform| between 4.1208 and 4.4661: inertia (negative, zero, positive) = (275, 35, 14), smallest positive eigenvalue 0.009498
+   ratio 0.9997639,    4 runs, |transform| between 4.1302 and 4.4227: inertia (negative, zero, positive) = (277, 35, 12), smallest positive eigenvalue 0.018507
+   ratio 0.9997806,    1 runs, |transform| between 4.0937 and 4.4382: inertia (negative, zero, positive) = (281, 35, 8), smallest positive eigenvalue 0.000744
+   ratio 0.9997987,    3 runs, |transform| between 4.0915 and 4.4020: inertia (negative, zero, positive) = (281, 35, 8), smallest positive eigenvalue 0.010737
+   ratio 0.9997987,    3 runs, |transform| between 4.1150 and 4.4294: inertia (negative, zero, positive) = (278, 35, 11), smallest positive eigenvalue 0.020401
+   ratio 0.9998506,    2 runs, |transform| between 4.1175 and 4.3862: inertia (negative, zero, positive) = (287, 35, 2), smallest positive eigenvalue 0.045131
+   ratio 0.9998506,    1 runs, |transform| between 4.1478 and 4.3660: inertia (negative, zero, positive) = (285, 35, 4), smallest positive eigenvalue 0.016394
+   ratio 0.9998622,    2 runs, |transform| between 4.1205 and 4.3835: inertia (negative, zero, positive) = (281, 35, 8), smallest positive eigenvalue 0.011565
+   ratio 0.9998622,    1 runs, |transform| between 4.1206 and 4.4225: inertia (negative, zero, positive) = (280, 35, 9), smallest positive eigenvalue 0.005374
+   ratio 0.9998826,    2 runs, |transform| between 4.1290 and 4.3646: inertia (negative, zero, positive) = (278, 35, 11), smallest positive eigenvalue 0.010346
+   ratio 0.9998826,    2 runs, |transform| between 4.1416 and 4.3593: inertia (negative, zero, positive) = (280, 35, 9), smallest positive eigenvalue 0.014599
+   ratio 0.9998826,    2 runs, |transform| between 4.1424 and 4.4026: inertia (negative, zero, positive) = (281, 35, 8), smallest positive eigenvalue 0.001934
+   ratio 0.9998896,    1 runs, |transform| between 4.1441 and 4.3394: inertia (negative, zero, positive) = (275, 35, 14), smallest positive eigenvalue 0.013653
+   ratio 0.9998896,    5 runs, |transform| between 4.1703 and 4.3862: inertia (negative, zero, positive) = (279, 35, 10), smallest positive eigenvalue 0.024537
+   ratio 0.9998945,    4 runs, |transform| between 4.1234 and 4.3561: inertia (negative, zero, positive) = (282, 35, 7), smallest positive eigenvalue 0.000001
+   ratio 0.9998945,    4 runs, |transform| between 4.1387 and 4.4038: inertia (negative, zero, positive) = (282, 35, 7), smallest positive eigenvalue 0.000875
+   ratio 0.9998991,    4 runs, |transform| between 4.1413 and 4.3604: inertia (negative, zero, positive) = (285, 35, 4), smallest positive eigenvalue 0.001829
+   ratio 0.9998991,    4 runs, |transform| between 4.1676 and 4.3656: inertia (negative, zero, positive) = (279, 35, 10), smallest positive eigenvalue 0.007144
+   ratio 0.9999009,    4 runs, |transform| between 4.1454 and 4.3995: inertia (negative, zero, positive) = (285, 35, 4), smallest positive eigenvalue 0.040668
+   ratio 0.9999009,    3 runs, |transform| between 4.1580 and 4.3779: inertia (negative, zero, positive) = (279, 35, 10), smallest positive eigenvalue 0.006099
+   ratio 0.9999137,    1 runs, |transform| between 4.1219 and 4.3518: inertia (negative, zero, positive) = (285, 35, 4), smallest positive eigenvalue 0.005134
+   ratio 0.9999188,    2 runs, |transform| between 4.1293 and 4.3266: inertia (negative, zero, positive) = (279, 35, 10), smallest positive eigenvalue 0.006343
+   ratio 0.9999188,    2 runs, |transform| between 4.1801 and 4.3946: inertia (negative, zero, positive) = (277, 35, 12), smallest positive eigenvalue 0.005804
+   ratio 0.9999258,    2 runs, |transform| between 4.1644 and 4.3364: inertia (negative, zero, positive) = (285, 35, 4), smallest positive eigenvalue 0.006525
+   ratio 0.9999265,    4 runs, |transform| between 4.1744 and 4.3454: inertia (negative, zero, positive) = (287, 35, 2), smallest positive eigenvalue 0.041524
+   ratio 0.9999265,    2 runs, |transform| between 4.1802 and 4.3791: inertia (negative, zero, positive) = (284, 35, 5), smallest positive eigenvalue 0.001183
+   ratio 0.9999270,    1 runs, |transform| between 4.1521 and 4.3480: inertia (negative, zero, positive) = (281, 35, 8), smallest positive eigenvalue 0.000515
+   ratio 0.9999270,    8 runs, |transform| between 4.1632 and 4.3421: inertia (negative, zero, positive) = (282, 35, 7), smallest positive eigenvalue 0.015575
+   ratio 0.9999411,    1 runs, |transform| between 4.1785 and 4.3194: inertia (negative, zero, positive) = (281, 35, 8), smallest positive eigenvalue 0.013812
+   ratio 0.9999411,    2 runs, |transform| between 4.1798 and 4.3356: inertia (negative, zero, positive) = (282, 35, 7), smallest positive eigenvalue 0.006380
+   ratio 0.9999418,    1 runs, |transform| between 4.1688 and 4.3550: inertia (negative, zero, positive) = (278, 35, 11), smallest positive eigenvalue 0.001277
+   ratio 0.9999418,    1 runs, |transform| between 4.1754 and 4.3125: inertia (negative, zero, positive) = (286, 35, 3), smallest positive eigenvalue 0.000893
+   ratio 0.9999494,    2 runs, |transform| between 4.1588 and 4.3305: inertia (negative, zero, positive) = (284, 35, 5), smallest positive eigenvalue 0.005004
+   ratio 0.9999494,    4 runs, |transform| between 4.1840 and 4.3454: inertia (negative, zero, positive) = (281, 35, 8), smallest positive eigenvalue 0.011000
+   ratio 0.9999575,    4 runs, |transform| between 4.1681 and 4.3040: inertia (negative, zero, positive) = (278, 35, 11), smallest positive eigenvalue 0.004768
+   ratio 0.9999575,    7 runs, |transform| between 4.1877 and 4.3178: inertia (negative, zero, positive) = (281, 35, 8), smallest positive eigenvalue 0.002477
+   ratio 0.9999578,    6 runs, |transform| between 4.1744 and 4.3255: inertia (negative, zero, positive) = (281, 35, 8), smallest positive eigenvalue 0.004629
+   ratio 0.9999578,    1 runs, |transform| between 4.1972 and 4.3279: inertia (negative, zero, positive) = (283, 35, 6), smallest positive eigenvalue 0.008824
+   ratio 0.9999590,    3 runs, |transform| between 4.1708 and 4.3246: inertia (negative, zero, positive) = (287, 35, 2), smallest positive eigenvalue 0.006987
+   ratio 0.9999590,    2 runs, |transform| between 4.1829 and 4.3326: inertia (negative, zero, positive) = (286, 35, 3), smallest positive eigenvalue 0.022102
+   ratio 0.9999593,    3 runs, |transform| between 4.1856 and 4.3281: inertia (negative, zero, positive) = (287, 35, 2), smallest positive eigenvalue 0.033672
+   ratio 0.9999593,    3 runs, |transform| between 4.1924 and 4.3052: inertia (negative, zero, positive) = (281, 35, 8), smallest positive eigenvalue 0.000746
+   ratio 0.9999614,    5 runs, |transform| between 4.1808 and 4.3187: inertia (negative, zero, positive) = (284, 35, 5), smallest positive eigenvalue 0.001520
+   ratio 0.9999614,    4 runs, |transform| between 4.1813 and 4.3180: inertia (negative, zero, positive) = (285, 35, 4), smallest positive eigenvalue 0.001102
+   ratio 0.9999708,    1 runs, |transform| between 4.2005 and 4.2991: inertia (negative, zero, positive) = (285, 35, 4), smallest positive eigenvalue 0.001858
+   ratio 0.9999710,    6 runs, |transform| between 4.1863 and 4.3049: inertia (negative, zero, positive) = (278, 35, 11), smallest positive eigenvalue 0.001328
+   ratio 0.9999710,    5 runs, |transform| between 4.2017 and 4.3366: inertia (negative, zero, positive) = (283, 35, 6), smallest positive eigenvalue 0.008150
+   ratio 0.9999718,   11 runs, |transform| between 4.1989 and 4.3182: inertia (negative, zero, positive) = (283, 35, 6), smallest positive eigenvalue 0.004476
+   ratio 0.9999733,    2 runs, |transform| between 4.1879 and 4.3055: inertia (negative, zero, positive) = (283, 35, 6), smallest positive eigenvalue 0.001249
+   ratio 0.9999733,    4 runs, |transform| between 4.1993 and 4.3035: inertia (negative, zero, positive) = (287, 35, 2), smallest positive eigenvalue 0.013574
+   ratio 0.9999743,    1 runs, |transform| between 4.1798 and 4.2951: inertia (negative, zero, positive) = (285, 35, 4), smallest positive eigenvalue 0.009363
+   ratio 0.9999751,    1 runs, |transform| between 4.1867 and 4.3072: inertia (negative, zero, positive) = (285, 35, 4), smallest positive eigenvalue 0.004407
+   ratio 0.9999751,    6 runs, |transform| between 4.1986 and 4.3157: inertia (negative, zero, positive) = (284, 35, 5), smallest positive eigenvalue 0.002836
+   ratio 0.9999785,    2 runs, |transform| between 4.1913 and 4.3068: inertia (negative, zero, positive) = (289, 35, 0), smallest positive eigenvalue 0.000000
+   ratio 0.9999799,    1 runs, |transform| between 4.1986 and 4.3181: inertia (negative, zero, positive) = (285, 35, 4), smallest positive eigenvalue 0.004344
+   ratio 0.9999808,    1 runs, |transform| between 4.2071 and 4.3079: inertia (negative, zero, positive) = (281, 35, 8), smallest positive eigenvalue 0.000012
+   ratio 0.9999808,    4 runs, |transform| between 4.2092 and 4.2941: inertia (negative, zero, positive) = (287, 35, 2), smallest positive eigenvalue 0.004355
+   ratio 0.9999825,    2 runs, |transform| between 4.1981 and 4.3070: inertia (negative, zero, positive) = (287, 35, 2), smallest positive eigenvalue 0.013497
+   ratio 0.9999825,    2 runs, |transform| between 4.2090 and 4.2944: inertia (negative, zero, positive) = (284, 35, 5), smallest positive eigenvalue 0.001316
+   ratio 0.9999863,    3 runs, |transform| between 4.2102 and 4.2774: inertia (negative, zero, positive) = (286, 35, 3), smallest positive eigenvalue 0.003950
+   ratio 0.9999869,    3 runs, |transform| between 4.2085 and 4.2954: inertia (negative, zero, positive) = (287, 35, 2), smallest positive eigenvalue 0.004665
+   ratio 0.9999869,    5 runs, |transform| between 4.2130 and 4.2786: inertia (negative, zero, positive) = (287, 35, 2), smallest positive eigenvalue 0.001718
+   ratio 0.9999883,    2 runs, |transform| between 4.2102 and 4.2951: inertia (negative, zero, positive) = (285, 35, 4), smallest positive eigenvalue 0.000276
+   ratio 0.9999897,    2 runs, |transform| between 4.2059 and 4.2923: inertia (negative, zero, positive) = (283, 35, 6), smallest positive eigenvalue 0.003180
+   ratio 0.9999897,    1 runs, |transform| between 4.2147 and 4.2770: inertia (negative, zero, positive) = (283, 35, 6), smallest positive eigenvalue 0.000411
+   ratio 0.9999899,    8 runs, |transform| between 4.2139 and 4.2891: inertia (negative, zero, positive) = (289, 35, 0), smallest positive eigenvalue 0.000000
+   ratio 0.9999899,    6 runs, |transform| between 4.2175 and 4.2778: inertia (negative, zero, positive) = (289, 35, 0), smallest positive eigenvalue 0.000000
+   ratio 0.9999917,    4 runs, |transform| between 4.2145 and 4.2718: inertia (negative, zero, positive) = (288, 35, 1), smallest positive eigenvalue 0.007721
+   ratio 0.9999917,    3 runs, |transform| between 4.2187 and 4.2756: inertia (negative, zero, positive) = (286, 35, 3), smallest positive eigenvalue 0.003736
+   ratio 0.9999929,    1 runs, |transform| between 4.2165 and 4.2671: inertia (negative, zero, positive) = (285, 35, 4), smallest positive eigenvalue 0.000079
+   ratio 0.9999929,    1 runs, |transform| between 4.2189 and 4.2761: inertia (negative, zero, positive) = (286, 35, 3), smallest positive eigenvalue 0.005609
+   ratio 0.9999956,    1 runs, |transform| between 4.2217 and 4.2655: inertia (negative, zero, positive) = (287, 35, 2), smallest positive eigenvalue 0.001151
+   ratio 0.9999956,    1 runs, |transform| between 4.2243 and 4.2684: inertia (negative, zero, positive) = (287, 35, 2), smallest positive eigenvalue 0.000788
+   ratio 0.9999961,    8 runs, |transform| between 4.2203 and 4.2631: inertia (negative, zero, positive) = (287, 35, 2), smallest positive eigenvalue 0.005150
+   ratio 0.9999961,    4 runs, |transform| between 4.2239 and 4.2670: inertia (negative, zero, positive) = (287, 35, 2), smallest positive eigenvalue 0.006692
+   ratio 0.9999965,    1 runs, |transform| between 4.2241 and 4.2643: inertia (negative, zero, positive) = (287, 35, 2), smallest positive eigenvalue 0.000984
+   ratio 0.9999965,    4 runs, |transform| between 4.2288 and 4.2649: inertia (negative, zero, positive) = (284, 35, 5), smallest positive eigenvalue 0.004598
+   ratio 0.9999969,    5 runs, |transform| between 4.2219 and 4.2605: inertia (negative, zero, positive) = (287, 35, 2), smallest positive eigenvalue 0.002594
+   ratio 0.9999969,    4 runs, |transform| between 4.2283 and 4.2666: inertia (negative, zero, positive) = (285, 35, 4), smallest positive eigenvalue 0.003021
+   ratio 0.9999974,    2 runs, |transform| between 4.2270 and 4.2627: inertia (negative, zero, positive) = (287, 35, 2), smallest positive eigenvalue 0.000114
+   ratio 0.9999986,    4 runs, |transform| between 4.2288 and 4.2582: inertia (negative, zero, positive) = (287, 35, 2), smallest positive eigenvalue 0.000903
+   ratio 0.9999986,    4 runs, |transform| between 4.2338 and 4.2560: inertia (negative, zero, positive) = (284, 35, 5), smallest positive eigenvalue 0.000366
+   ratio 0.9999989,    9 runs, |transform| between 4.2338 and 4.2577: inertia (negative, zero, positive) = (289, 35, 0), smallest positive eigenvalue 0.000000
+   ratio 0.9999997,    1 runs, |transform| between 4.2383 and 4.2497: inertia (negative, zero, positive) = (287, 35, 2), smallest positive eigenvalue 0.000631
+   ratio 0.9999997,    1 runs, |transform| between 4.2384 and 4.2501: inertia (negative, zero, positive) = (289, 35, 0), smallest positive eigenvalue 0.000000
+   ratio 0.9999997,    4 runs, |transform| between 4.2369 and 4.2509: inertia (negative, zero, positive) = (289, 35, 0), smallest positive eigenvalue 0.000000
+   ratio 0.9999997,    5 runs, |transform| between 4.2383 and 4.2505: inertia (negative, zero, positive) = (288, 35, 1), smallest positive eigenvalue 0.002964
+   ratio 0.9999998,    2 runs, |transform| between 4.2374 and 4.2477: inertia (negative, zero, positive) = (287, 35, 2), smallest positive eigenvalue 0.001202
+   ratio 0.9999998,    4 runs, |transform| between 4.2385 and 4.2481: inertia (negative, zero, positive) = (287, 35, 2), smallest positive eigenvalue 0.001128
+chain of 16 rotators, as given: Tr|S| = 63.999413334405, largest derivative of the energy 1.5e-15
+   polished: Tr|S| = 63.999413334405, ratio 0.999990833350, deficit 0.000586665595, largest derivative of the energy 2.2e-16, |transform| between 3.975301 and 4.034611
+   largest change of an angle under the polishing: 9.3e-16
+   U = Pol(S): 1-norm 63.999413334405, S is the phase matrix of U: True, entries of |U| between 0.248717 and 0.252894
+   Hessian, hessL: 0 positive eigenvalues, 31 zero ones, 225 negative ones, the largest negative one being -0.003479
+   Hessian, hessM: 0 positive eigenvalues, 31 zero ones, 225 negative ones, the largest negative one being -0.000217
+   Hessian, finite differences: 0 positive eigenvalues, 31 zero ones, 225 negative ones, the largest negative one being -0.003479
+   cooling on U_16 from 6 perturbed points, at distance 0.02: final 1-norm minus the initial one: -1.4e-14 -2.1e-14 -1.4e-14 5.0e-14 -1.4e-14 0.0e+00
+chain of 16 rotators, as given: Tr|S| = 63.999413334405, largest derivative of the energy 2.0e-15
+   polished: Tr|S| = 63.999413334405, ratio 0.999990833350, deficit 0.000586665595, largest derivative of the energy 3.3e-16, |transform| between 3.975301 and 4.034611
+   largest change of an angle under the polishing: 1.2e-15
+   U = Pol(S): 1-norm 63.999413334405, S is the phase matrix of U: True, entries of |U| between 0.248717 and 0.252894
+   Hessian, hessL: 0 positive eigenvalues, 31 zero ones, 225 negative ones, the largest negative one being -0.003479
+   Hessian, hessM: 0 positive eigenvalues, 31 zero ones, 225 negative ones, the largest negative one being -0.000217
+   Hessian, finite differences: 0 positive eigenvalues, 31 zero ones, 225 negative ones, the largest negative one being -0.003479
+   cooling on U_16 from 6 perturbed points, at distance 0.02: final 1-norm minus the initial one: 7.1e-15 -3.6e-14 -2.1e-14 -7.1e-15 -2.1e-14 -2.8e-14
+chain of 17 rotators, as given: Tr|S| = 70.092775888010, largest derivative of the energy 1.8e-15
+   polished: Tr|S| = 70.092775888010, ratio 0.999999718266, deficit 0.000019747490, largest derivative of the energy 1.0e-15, |transform| between 4.117657 and 4.130303
+   largest change of an angle under the polishing: 7.9e-15
+   U = Pol(S): 1-norm 70.092775888010, S is the phase matrix of U: True, entries of |U| between 0.242274 and 0.242907
+   Hessian, hessL: 0 positive eigenvalues, 33 zero ones, 256 negative ones, the largest negative one being -0.000059
+   Hessian, hessM: 0 positive eigenvalues, 33 zero ones, 256 negative ones, the largest negative one being -0.000003
+   Hessian, finite differences: 0 positive eigenvalues, 35 zero ones, 254 negative ones, the largest negative one being -0.000427
+   cooling on U_17 from 6 perturbed points, at distance 0.02: final 1-norm minus the initial one: -2.0e-11 -1.8e-11 -5.9e-12 -1.8e-11 -1.6e-11 -2.0e-11
+chain of 17 rotators, as given: Tr|S| = 70.092775888010, largest derivative of the energy 2.0e-15
+   polished: Tr|S| = 70.092775888010, ratio 0.999999718266, deficit 0.000019747490, largest derivative of the energy 1.2e-15, |transform| between 4.118665 and 4.129413
+   largest change of an angle under the polishing: 8.7e-15
+   U = Pol(S): 1-norm 70.092775888010, S is the phase matrix of U: True, entries of |U| between 0.242215 and 0.242959
+   Hessian, hessL: 0 positive eigenvalues, 33 zero ones, 256 negative ones, the largest negative one being -0.002657
+   Hessian, hessM: 0 positive eigenvalues, 33 zero ones, 256 negative ones, the largest negative one being -0.000156
+   Hessian, finite differences: 0 positive eigenvalues, 33 zero ones, 256 negative ones, the largest negative one being -0.002655
+   cooling on U_17 from 6 perturbed points, at distance 0.02: final 1-norm minus the initial one: 4.3e-14 5.7e-14 2.8e-14 8.5e-14 2.8e-14 5.7e-14
+chain of 18 rotators, as given: Tr|S| = 76.365889013449, largest derivative of the energy 1.7e-15
+   polished: Tr|S| = 76.365889013449, ratio 0.999978480977, deficit 0.001643354698, largest derivative of the energy 1.5e-15, |transform| between 4.191263 and 4.306820
+   largest change of an angle under the polishing: 1.2e-14
+   U = Pol(S): 1-norm 76.365889013449, S is the phase matrix of U: True, entries of |U| between 0.233771 and 0.238858
+   Hessian, hessL: 0 positive eigenvalues, 35 zero ones, 289 negative ones, the largest negative one being -0.009803
+   Hessian, hessM: 0 positive eigenvalues, 35 zero ones, 289 negative ones, the largest negative one being -0.000545
+   Hessian, finite differences: 0 positive eigenvalues, 35 zero ones, 289 negative ones, the largest negative one being -0.009806
+   cooling on U_18 from 6 perturbed points, at distance 0.02: final 1-norm minus the initial one: 2.8e-14 -2.8e-14 2.8e-14 2.8e-14 0.0e+00 -1.4e-14
+chain of 18 rotators, as given: Tr|S| = 76.366762649231, largest derivative of the energy 1.4e-15
+   polished: Tr|S| = 76.366762649231, ratio 0.999989920862, deficit 0.000769718916, largest derivative of the energy 1.3e-15, |transform| between 4.213914 and 4.289089
+   largest change of an angle under the polishing: 2.8e-15
+   U = Pol(S): 1-norm 76.366762649231, S is the phase matrix of U: True, entries of |U| between 0.234306 and 0.237653
+   Hessian, hessL: 0 positive eigenvalues, 35 zero ones, 289 negative ones, the largest negative one being -0.001830
+   Hessian, hessM: 0 positive eigenvalues, 35 zero ones, 289 negative ones, the largest negative one being -0.000102
+   Hessian, finite differences: 0 positive eigenvalues, 35 zero ones, 289 negative ones, the largest negative one being -0.001831
+   cooling on U_18 from 6 perturbed points, at distance 0.02: final 1-norm minus the initial one: 2.8e-14 1.4e-14 -1.4e-14 1.4e-14 2.8e-14 2.8e-14
+chain of 18 rotators, as given: Tr|S| = 76.366762649231, largest derivative of the energy 1.4e-15
+   polished: Tr|S| = 76.366762649231, ratio 0.999989920862, deficit 0.000769718916, largest derivative of the energy 1.0e-15, |transform| between 4.217512 and 4.277762
+   largest change of an angle under the polishing: 1.5e-15
+   U = Pol(S): 1-norm 76.366762649231, S is the phase matrix of U: True, entries of |U| between 0.234106 and 0.238283
+   Hessian, hessL: 0 positive eigenvalues, 35 zero ones, 289 negative ones, the largest negative one being -0.000486
+   Hessian, hessM: 0 positive eigenvalues, 35 zero ones, 289 negative ones, the largest negative one being -0.000027
+   Hessian, finite differences: 0 positive eigenvalues, 35 zero ones, 289 negative ones, the largest negative one being -0.000486
+   cooling on U_18 from 6 perturbed points, at distance 0.02: final 1-norm minus the initial one: -1.4e-14 0.0e+00 0.0e+00 0.0e+00 -2.8e-14 0.0e+00
+chain of 18 rotators, as given: Tr|S| = 76.367447504675, largest derivative of the energy 1.7e-15
+   polished: Tr|S| = 76.367447504675, ratio 0.999998888749, deficit 0.000084863473, largest derivative of the energy 1.2e-15, |transform| between 4.233798 and 4.257659
+   largest change of an angle under the polishing: 2.5e-15
+   U = Pol(S): 1-norm 76.367447504675, S is the phase matrix of U: True, entries of |U| between 0.235211 and 0.236537
+   Hessian, hessL: 0 positive eigenvalues, 35 zero ones, 289 negative ones, the largest negative one being -0.000904
+   Hessian, hessM: 0 positive eigenvalues, 35 zero ones, 289 negative ones, the largest negative one being -0.000050
+   Hessian, finite differences: 0 positive eigenvalues, 35 zero ones, 289 negative ones, the largest negative one being -0.000905
+   cooling on U_18 from 6 perturbed points, at distance 0.02: final 1-norm minus the initial one: 2.8e-14 2.8e-14 2.8e-14 4.3e-14 5.7e-14 4.3e-14
+chain of 18 rotators, as given: Tr|S| = 76.367508018042, largest derivative of the energy 2.6e-15
+   polished: Tr|S| = 76.367508018042, ratio 0.999999681146, deficit 0.000024350105, largest derivative of the energy 1.5e-15, |transform| between 4.238372 and 4.250118
+   largest change of an angle under the polishing: 9.9e-15
+   U = Pol(S): 1-norm 76.367508018042, S is the phase matrix of U: True, entries of |U| between 0.235460 and 0.236093
+   Hessian, hessL: 0 positive eigenvalues, 35 zero ones, 289 negative ones, the largest negative one being -0.001338
+   Hessian, hessM: 0 positive eigenvalues, 35 zero ones, 289 negative ones, the largest negative one being -0.000074
+   Hessian, finite differences: 0 positive eigenvalues, 35 zero ones, 289 negative ones, the largest negative one being -0.001339
+   cooling on U_18 from 6 perturbed points, at distance 0.02: final 1-norm minus the initial one: -1.4e-14 2.8e-14 1.4e-14 2.8e-14 2.8e-14 1.4e-14
+chain of 18 rotators, as given: Tr|S| = 76.367508672108, largest derivative of the energy 2.1e-15
+   polished: Tr|S| = 76.367508672108, ratio 0.999999689711, deficit 0.000023696039, largest derivative of the energy 9.6e-16, |transform| between 4.236862 and 4.250880
+   largest change of an angle under the polishing: 5.7e-14
+   U = Pol(S): 1-norm 76.367508672108, S is the phase matrix of U: True, entries of |U| between 0.235459 and 0.236140
+   Hessian, hessL: 0 positive eigenvalues, 35 zero ones, 289 negative ones, the largest negative one being -0.004169
+   Hessian, hessM: 0 positive eigenvalues, 35 zero ones, 289 negative ones, the largest negative one being -0.000232
+   Hessian, finite differences: 0 positive eigenvalues, 35 zero ones, 289 negative ones, the largest negative one being -0.004169
+   cooling on U_18 from 6 perturbed points, at distance 0.02: final 1-norm minus the initial one: 0.0e+00 2.8e-14 2.8e-14 0.0e+00 1.4e-14 1.4e-14
