@@ -1,0 +1,26 @@
+{
+  "title": "A thermodynamic promenade through design theory",
+  "description": "<p>The rescaled Hadamard matrices are the orthogonal matrices attaining the bound ||U||<sub>1</sub> &le; N&radic;N, and the local maximizers of the 1-norm, called almost Hadamard matrices, include matrices coming from block designs, such as the Fano plane and the Paley biplane. We look at such matrices from the point of view of statistical mechanics, where they can be frozen, as couplings of an array of Ising spins, or moving, as a particle on O<sub>N</sub>. Besides the plain local maximizers there are twisted ones, coming from the Fano plane, which disprove the conjecture that S<sup>t</sup>U, with S = sgn(U), must be positive. The design arrays have crystalline states at any order, such as the hyperovals, the unitals and the Baer subplanes of the projective plane of order 4. On the moving side, we study the energy landscape around the Fano matrix, the known optimum at N = 7, we show that the projective plane of order 3 is optimal at N = 13, by an analogue of the bound of Barba, and we improve the best known value at N = 11. We also discuss the circulant case. In the complex case, we show with computer assistance that there is a circulant matrix of order 16 contradicting the almost Hadamard conjecture.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Fable"
+    },
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    }
+  ],
+  "keywords": [
+    "almost Hadamard matrix",
+    "block design",
+    "Fano plane",
+    "Paley biplane",
+    "Ising model",
+    "crystalline state",
+    "circulant matrix",
+    "computer-assisted proof"
+  ]
+}
